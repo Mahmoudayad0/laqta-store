@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لقطة ستور | منتجات عملية بأسعار تشدك — الدفع عند الاستلام</title>
+<meta name="description" content="لقطة ستور: منتجات عملية للبيت والسفر والعناية بأسعار تشدك، الدفع عند الاستلام وتوصيل لكل مصر. اطلب واتساب 01007324075">
+<meta property="og:title" content="لقطة ستور | Laqta Store">
+<meta property="og:description" content="منتجات عملية بأسعار تشدك — الدفع عند الاستلام وتوصيل لكل مصر">
+<meta property="og:image" content="img/logo.png">
+<link rel="icon" href="img/logo.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+--teal:#085c60;--teal-d:#04373c;--teal-l:#0e7c82;--orange:#f97316;--orange-d:#ea580c;
+--cream:#fff7ed;--sand:#faf6ef;--ink:#12222b;--mut:#5a6d78;--line:#e9e2d6;
+--r:22px;--sh:0 10px 34px rgba(18,34,43,.10);--sh2:0 22px 54px rgba(18,34,43,.18)}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding-inline:18px}
+
+/* شريط علوي */
+.topbar{background:var(--teal-d);color:#d7f0f0;text-align:center;font-size:.92rem;font-weight:700;padding:9px 14px}
+.topbar b{color:#ffb26b}
+
+/* تنقل */
+nav{position:sticky;top:0;z-index:50;background:rgba(255,251,245,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:18px;padding-block:10px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:900;font-size:1.22rem}
+.brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.brand small{display:block;font-size:.68rem;color:var(--orange-d);font-weight:800;letter-spacing:.4px}
+.links{display:flex;gap:4px;margin-inline-start:auto}
+.links a{color:var(--ink);font-weight:700;font-size:.98rem;padding:9px 14px;border-radius:999px;transition:.2s}
+.links a:hover{background:#f3e9da;color:var(--orange-d)}
+.nav-cta{background:var(--orange);color:#fff!important;font-weight:900;padding:11px 20px;border-radius:999px;box-shadow:0 8px 20px rgba(249,115,22,.35);transition:.2s}
+.nav-cta:hover{background:var(--orange-d);transform:translateY(-1px)}
+
+/* هيرو */
+.hero{position:relative;background:
+ radial-gradient(700px 420px at 85% -10%,rgba(249,115,22,.45),transparent 60%),
+ radial-gradient(800px 500px at 8% 110%,rgba(14,124,130,.55),transparent 60%),
+ linear-gradient(150deg,#7c2d12 0%,#431407 55%,#2a0d04 100%);color:#fff;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 -1px 0;height:64px;background:var(--sand);
+ clip-path:ellipse(75% 100% at 50% 115%)}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:58px 0 104px}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.32);
+ padding:7px 15px;border-radius:999px;font-size:.9rem;font-weight:800;color:#ffe3c7}
+.kicker i{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 5px rgba(74,222,128,.25);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(74,222,128,.05)}}
+.hero h1{font-size:clamp(2.2rem,5.4vw,3.7rem);line-height:1.18;font-weight:900;margin:18px 0 12px}
+.hero h1 .hl{color:#ffb26b;position:relative;white-space:nowrap}
+.hero p.sub{font-size:clamp(1.02rem,2vw,1.22rem);color:#ffe9d6;max-width:34em}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:900;border-radius:999px;padding:15px 28px;font-size:1.05rem;transition:.22s;border:2px solid transparent}
+.btn-orange{background:linear-gradient(180deg,#fb923c,var(--orange-d));color:#fff;box-shadow:0 14px 30px rgba(234,88,12,.45)}
+.btn-orange:hover{transform:translateY(-2px);box-shadow:0 20px 38px rgba(234,88,12,.5)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.trust span{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+ padding:9px 15px;border-radius:14px;font-weight:800;font-size:.94rem}
+.trust svg{flex:none}
+.hero-visual{position:relative;justify-self:center;width:min(400px,88vw)}
+.hero-visual .ring{position:absolute;inset:-22px;border-radius:34%;border:2px dashed rgba(255,178,107,.5);animation:spin 46s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-visual img.logo{width:100%;aspect-ratio:1;object-fit:contain;background:#5a2410;border-radius:29%;box-shadow:0 34px 80px rgba(0,0,0,.5);border:6px solid rgba(255,255,255,.16)}
+.chip{position:absolute;background:#fff;color:var(--ink);font-weight:900;font-size:.92rem;padding:10px 16px;border-radius:999px;
+ box-shadow:var(--sh2);display:flex;gap:7px;align-items:center;animation:float 4.5s ease-in-out infinite}
+.chip.c1{top:6%;inset-inline-start:-7%}
+.chip.c2{bottom:-20px;inset-inline-end:-4%;animation-delay:1.4s}
+.chip b{color:var(--orange-d)}
+@keyframes float{50%{transform:translateY(-11px)}}
+
+/* أقسام */
+section{padding:64px 0 8px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 36px}
+.sec-head .tag{color:var(--orange-d);font-weight:900;font-size:.92rem;letter-spacing:.5px}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:900;line-height:1.3;margin:6px 0 8px}
+.sec-head p{color:var(--mut);font-size:1.05rem}
+
+/* منتجات */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+.card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column;
+ border:1px solid #f0e8da;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-7px);box-shadow:var(--sh2)}
+.card .ph{position:relative;overflow:hidden;aspect-ratio:4/3.4;background:#f3ede2}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:hover .ph img{transform:scale(1.07)}
+.badge{position:absolute;top:14px;inset-inline-start:14px;background:var(--orange);color:#fff;font-weight:900;
+ font-size:.82rem;padding:6px 13px;border-radius:999px;box-shadow:0 8px 18px rgba(234,88,12,.45);z-index:2}
+.badge.teal{background:var(--teal);box-shadow:0 8px 18px rgba(8,92,96,.4)}
+.cod{position:absolute;bottom:14px;inset-inline-end:14px;background:rgba(4,55,60,.88);color:#d9f6f6;font-weight:800;
+ font-size:.8rem;padding:6px 12px;border-radius:999px;z-index:2}
+.body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:9px;flex:1}
+.cat{color:var(--teal-l);font-weight:900;font-size:.82rem}
+.card h3{font-size:1.28rem;font-weight:900;line-height:1.35}
+.card p{color:var(--mut);font-size:.99rem;flex:1}
+.feats{list-style:none;display:flex;flex-wrap:wrap;gap:7px}
+.feats li{background:var(--cream);color:#9a4a0c;font-weight:800;font-size:.82rem;padding:5px 11px;border-radius:999px}
+.price-row{display:flex;align-items:baseline;gap:8px;margin-top:4px}
+.price{font-size:1.9rem;font-weight:900;color:var(--teal)}
+.price small{font-size:.9rem;color:var(--mut);font-weight:700}
+.actions{display:flex;gap:10px;margin-top:8px}
+.btn-order{flex:1.35;text-align:center;background:linear-gradient(180deg,#fb923c,var(--orange-d));color:#fff;
+ font-weight:900;font-size:1.05rem;padding:15px 10px;border-radius:15px;box-shadow:0 12px 24px rgba(234,88,12,.35);transition:.22s}
+.btn-order:hover{transform:translateY(-2px);box-shadow:0 17px 30px rgba(234,88,12,.42)}
+.btn-wa{flex:1;text-align:center;background:#e9f9f1;color:#0a6b4c;border:2px solid #25d366;font-weight:900;
+ font-size:1.02rem;padding:13px 10px;border-radius:15px;transition:.22s}
+.btn-wa:hover{background:#25d366;color:#fff}
+
+/* خطوات */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.step{background:#fff;border:1px solid #f0e8da;border-radius:var(--r);padding:28px 22px;text-align:center;box-shadow:var(--sh);position:relative}
+.step .num{width:58px;height:58px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;
+ background:linear-gradient(160deg,var(--teal-l),var(--teal-d));color:#fff;font-size:1.5rem;font-weight:900;
+ box-shadow:0 12px 24px rgba(8,92,96,.35)}
+.step h3{font-weight:900;font-size:1.14rem;margin-bottom:6px}
+.step p{color:var(--mut);font-size:.97rem}
+
+/* لماذا */
+.why{background:linear-gradient(150deg,var(--teal-d),var(--teal));color:#eaf7f7;border-radius:34px;
+ padding:46px 34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;box-shadow:var(--sh2)}
+.why .item h3{color:#ffb26b;font-weight:900;font-size:1.12rem;margin-bottom:6px;display:flex;gap:9px;align-items:center}
+.why .item p{color:#cfe9e9;font-size:.98rem}
+
+/* أسئلة */
+.faq{max-width:780px;margin:auto;display:flex;flex-direction:column;gap:13px}
+details{background:#fff;border:1px solid #f0e8da;border-radius:18px;padding:4px 22px;box-shadow:var(--sh)}
+summary{cursor:pointer;font-weight:900;font-size:1.06rem;padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--orange-d);font-weight:900;transition:.25s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);padding:0 0 18px;font-size:1rem}
+
+/* دعوة أخيرة */
+.final{margin:70px auto 0;background:
+ radial-gradient(560px 300px at 90% 0%,rgba(249,115,22,.5),transparent 60%),
+ linear-gradient(150deg,#7c2d12,#431407);color:#fff;border-radius:34px;text-align:center;
+ padding:54px 26px;box-shadow:var(--sh2)}
+.final img{width:104px;height:104px;border-radius:50%;object-fit:cover;margin:0 auto 16px;border:4px solid rgba(255,255,255,.25)}
+.final h2{font-size:clamp(1.7rem,3.8vw,2.5rem);font-weight:900;line-height:1.3}
+.final p{color:#ffe3c7;margin:10px auto 26px;max-width:36em;font-size:1.08rem}
+
+footer{margin-top:70px;background:#0d1b22;color:#a9bcc4;padding:44px 0 110px}
+.foot{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+.foot .brand{color:#fff}
+.foot p{max-width:30em;font-size:.97rem;margin-top:10px}
+.foot h4{color:#fff;font-weight:900;margin-bottom:12px}
+.foot ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.foot a{color:#a9bcc4;font-weight:700}
+.foot a:hover{color:#ffb26b}
+.copy{border-top:1px solid #1e323d;margin-top:34px;padding-top:20px;text-align:center;font-size:.9rem}
+
+.float{position:fixed;bottom:18px;inset-inline-start:18px;z-index:60;background:#25d366;color:#fff;font-weight:900;
+ padding:15px 24px;border-radius:999px;box-shadow:0 16px 36px rgba(18,140,80,.45);display:flex;gap:9px;align-items:center;transition:.22s}
+.float:hover{transform:translateY(-2px) scale(1.03)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+@media(max-width:860px){
+ .hero-in{grid-template-columns:1fr;text-align:center;padding:44px 0 96px;gap:44px}
+ .hero p.sub{margin-inline:auto}
+ .hero-cta,.trust{justify-content:center}
+ .links{display:none}
+ .chip.c1{inset-inline-start:0}.chip.c2{inset-inline-end:0}
+}
+@media(max-width:560px){
+ .grid{grid-template-columns:1fr}
+ section{padding-top:50px}
+ .why{padding:36px 22px}
+ .nav-cta{padding:10px 15px;font-size:.94rem}
+ .brand{font-size:1.08rem}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">الدفع عند الاستلام في كل مصر — <b>اطلب دلوقتي وادفع لما يوصلك</b></div>
+
+<nav><div class="wrap nav-in">
+  <a class="brand" href="#"><img src="img/logo.png" alt="لقطة ستور"><span>لقطة ستور<small>LAQTA STORE</small></span></a>
+  <div class="links">
+    <a href="#products">المنتجات</a><a href="#how">إزاي تطلب</a><a href="#why">ليه إحنا</a><a href="#faq">أسئلة شائعة</a>
+  </div>
+  <a class="nav-cta" href="https://wa.me/201007324075?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC">اطلب واتساب</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-in">
+  <div>
+    <span class="kicker"><i></i> متجر مصري — توصيل لكل المحافظات</span>
+    <h1>لقطات عملية<br>بأسعار <span class="hl">تشدّك</span> فعلًا</h1>
+    <p class="sub">منتجات مختارة للبيت والسفر والعناية، توصلك لحد بابك وتدفع عند الاستلام. لا دفع مقدم، ولا لف كتير — اختار لقطتك واطلب في دقيقة.</p>
+    <div class="hero-cta">
+      <a class="btn btn-orange" href="#products">شوف المنتجات ↓</a>
+      <a class="btn btn-ghost" href="https://wa.me/201007324075">كلمنا واتساب</a>
+    </div>
+    <div class="trust">
+      <span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/></svg> الدفع عند الاستلام</span>
+      <span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z"/><circle cx="7" cy="19" r="1.8"/><circle cx="17" cy="19" r="1.8"/></svg> توصيل لكل مصر</span>
+      <span><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#4ade80" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6z"/></svg> طلب في دقيقة</span>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="ring"></div>
+    <img class="logo" src="img/logo.png" alt="لقطة ستور">
+    <div class="chip c1">أسعار تبدأ من <b>399 جنيه</b></div>
+    <div class="chip c2"><b>5</b> لقطات مختارة ليك</div>
+  </div>
+</div></header>
+
+<main>
+<section id="products"><div class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">تشكيلة اللقطات</div>
+    <h2>اختار لقطتك… وادفع عند الاستلام</h2>
+    <p>كل منتج بسعره واضح من الأول، والشحن حسب محافظتك. اطلب من رابط المنتج أو ابعت كلمته على واتساب.</p>
+  </div>
+  <div class="grid">
+
+    <article class="card reveal">
+      <div class="ph"><span class="badge">لقطة السفر</span><span class="cod">الدفع عند الاستلام</span>
+      <img src="img/pillow.webp" alt="مخدة مساج هوائية للرقبة" loading="lazy"></div>
+      <div class="body">
+        <div class="cat">راحة وسفر</div>
+        <h3>مخدة مساج هوائية للرقبة</h3>
+        <p>قعدة المكتب ومشاوير العربية الطويلة بتتعب رقبتك؟ مخدة قابلة للنفخ بخامة مخمل ناعمة، تنفخها على قد راحتك وتفضيها وتشيلها في شنطتك.</p>
+        <ul class="feats"><li>قابلة للنفخ</li><li>مخمل ناعم</li><li>خفيفة في الشنطة</li></ul>
+        <div class="price-row"><span class="price">399 جنيه</span><small>+ الشحن حسب المحافظة</small></div>
+        <div class="actions">
+          <a class="btn-order" href="https://2156273.eg.dukan.shop/products/3c8ddb125a7c46b0838e3ad7d3c07bbe">اطلب دلوقتي</a>
+          <a class="btn-wa" href="https://wa.me/201007324075?text=%D9%85%D8%AE%D8%AF%D8%A9">واتساب</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="ph"><span class="badge teal">5 في 1</span><span class="cod">الدفع عند الاستلام</span>
+      <img src="img/hair5.webp" alt="فرشاة فرد الشعر 5 في 1" loading="lazy"></div>
+      <div class="body">
+        <div class="cat">عناية بالشعر</div>
+        <h3>فرشاة فرد الشعر 5 في 1</h3>
+        <p>بدل ما تشتري خمس أدوات لشعرك، أداة واحدة تعملهم كلهم: فرشاة ومجفف Hot Air Styler برؤوس قابلة للتبديل للتجفيف والتصفيف والفرد في البيت.</p>
+        <ul class="feats"><li>رؤوس قابلة للتبديل</li><li>تجفيف وتصفيف</li><li>في البيت</li></ul>
+        <div class="price-row"><span class="price">499 جنيه</span><small>+ الشحن حسب المحافظة</small></div>
+        <div class="actions">
+          <a class="btn-order" href="https://2156273.eg.dukan.shop/products/2f904ce0ab924be8af70b01c7dbd671d">اطلب دلوقتي</a>
+          <a class="btn-wa" href="https://wa.me/201007324075?text=%D9%81%D8%B1%D8%B4%D8%A7%D8%A9">واتساب</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="ph"><span class="badge">الأصلية</span><span class="cod">الدفع عند الاستلام</span>
+      <img src="img/onestep.webp" alt="فرشاة وان ستيب الأصلية" loading="lazy"></div>
+      <div class="body">
+        <div class="cat">عناية بالشعر</div>
+        <h3>فرشاة وان ستيب الأصلية</h3>
+        <p>شعرك بيهيش وتصفيفه بياخد وقت؟ وان ستيب تجفف وتصفف وتفرد في خطوة واحدة، لاستخدام يومي سريع في البيت من غير لف كتير.</p>
+        <ul class="feats"><li>خطوة واحدة</li><li>استخدام يومي</li><li>تصفيف أسرع</li></ul>
+        <div class="price-row"><span class="price">399 جنيه</span><small>+ الشحن حسب المحافظة</small></div>
+        <div class="actions">
+          <a class="btn-order" href="https://2156273.eg.dukan.shop/products/aaae714709f2437795882516630e7224">اطلب دلوقتي</a>
+          <a class="btn-wa" href="https://wa.me/201007324075?text=%D9%88%D8%A7%D9%86%20%D8%B3%D8%AA%D9%8A%D8%A8">واتساب</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="ph"><span class="badge teal">ترند الديكور</span><span class="cod">الدفع عند الاستلام</span>
+      <img src="img/lights.webp" alt="شبكة أنوار مضيئة 2×2" loading="lazy"></div>
+      <div class="body">
+        <div class="cat">ديكور البيت</div>
+        <h3>شبكة أنوار مضيئة 2×2</h3>
+        <p>ركن واحد ممكن يقلب شكل المكان كله: شبكة أنوار LED مقاس 2×2 متر للبلكونة أو الحيطة أو ركن القعدة، وتجهيز حلو لرمضان والمناسبات.</p>
+        <ul class="feats"><li>مقاس 2×2 متر</li><li>بلكونة وحيطة</li><li>رمضان ومناسبات</li></ul>
+        <div class="price-row"><span class="price">449 جنيه</span><small>+ الشحن حسب المحافظة</small></div>
+        <div class="actions">
+          <a class="btn-order" href="https://2156273.eg.dukan.shop/products/920ddf930941407f924293d4bf60b9f2">اطلب دلوقتي</a>
+          <a class="btn-wa" href="https://wa.me/201007324075?text=%D8%A3%D9%86%D9%88%D8%A7%D8%B1">واتساب</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal">
+      <div class="ph"><span class="badge">براند أصلي</span><span class="cod">الدفع عند الاستلام</span>
+      <img src="img/anker.webp" alt="سماعة Anker Soundcore R50i" loading="lazy"></div>
+      <div class="body">
+        <div class="cat">صوتيات</div>
+        <h3>Anker Soundcore R50i</h3>
+        <p>سماعة أنكر أصلية بسعر يشد: صوت BassUp قوي، تشغيل حتى 30 ساعة مع علبة الشحن، ومقاومة ماء IPX5 للمشاوير والتمرين.</p>
+        <ul class="feats"><li>BassUp</li><li>حتى 30 ساعة</li><li>IPX5</li></ul>
+        <div class="price-row"><span class="price">649 جنيه</span><small>+ الشحن حسب المحافظة</small></div>
+        <div class="actions">
+          <a class="btn-order" href="https://2156273.eg.dukan.shop/products/2aa7bbfafb364942baf1965f97e71068">اطلب دلوقتي</a>
+          <a class="btn-wa" href="https://wa.me/201007324075?text=%D8%B3%D9%85%D8%A7%D8%B9%D8%A9">واتساب</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card reveal" style="background:linear-gradient(160deg,var(--teal-d),var(--teal));color:#eaf7f7;border:none">
+      <div class="body" style="justify-content:center;text-align:center;padding:38px 26px;gap:14px">
+        <img src="img/logo.png" alt="لقطة ستور" style="width:96px;height:96px;border-radius:50%;object-fit:cover;margin:auto;border:4px solid rgba(255,255,255,.25)">
+        <h3 style="color:#fff;font-size:1.45rem">مش لاقي لقطتك؟</h3>
+        <p style="color:#cfe9e9;flex:none">ابعت لنا على واتساب وقولنا بتدور على إيه، وهنرشح لك أنسب منتج من تشكيلتنا بسعره واضح من الأول.</p>
+        <a class="btn-order" href="https://wa.me/201007324075?text=%D8%A8%D8%AF%D9%88%D8%B1%20%D8%B9%D9%84%D9%89%20%D9%85%D9%86%D8%AA%D8%AC" style="flex:none">اسأل على واتساب</a>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">الطلب سهل</div>
+    <h2>ثلاث خطوات… واللقطة عندك</h2>
+    <p>من غير حسابات ولا دفع مقدم ولا تعقيد.</p>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><div class="num">1</div><h3>اختار منتجك</h3><p>دوس «اطلب دلوقتي» على المنتج، أو ابعت كلمته على واتساب 01007324075.</p></div>
+    <div class="step reveal"><div class="num">2</div><h3>أكّد الطلب</h3><p>هنأكد معاك الاسم والعنوان والمحافظة، وسعر الشحن بيتحسب حسب محافظتك.</p></div>
+    <div class="step reveal"><div class="num">3</div><h3>ادفع عند الاستلام</h3><p>المنتج يوصلك لحد بابك، وتدفع تمنه والشحن كاش وانت بتستلم.</p></div>
+  </div>
+</div></section>
+
+<section id="why"><div class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">ليه لقطة ستور</div>
+    <h2>سعر يشدك… من غير مفاجآت</h2>
+  </div>
+  <div class="why reveal">
+    <div class="item"><h3>💵 الدفع عند الاستلام</h3><p>مفيش دفع مقدم خالص. تشوف منتجك في إيدك الأول وبعدين تدفع.</p></div>
+    <div class="item"><h3>🏷️ سعر واضح من الأول</h3><p>سعر كل منتج مكتوب قدامه، والشحن حسب المحافظة بيبان قبل ما تأكد طلبك.</p></div>
+    <div class="item"><h3>🚚 توصيل لكل مصر</h3><p>من إسكندرية لأسوان، طلبك بيتحرك ويوصلك لحد باب البيت.</p></div>
+    <div class="item"><h3>💬 رد سريع واتساب</h3><p>أي سؤال عن منتج أو طلبك، ابعت على 01007324075 وهنرد عليك.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-head reveal">
+    <div class="tag">أسئلة شائعة</div>
+    <h2>كل اللي محتاج تعرفه قبل ما تطلب</h2>
+  </div>
+  <div class="faq">
+    <details class="reveal"><summary>إزاي أطلب؟</summary><p>دوس «اطلب دلوقتي» تحت المنتج وكمّل بياناتك، أو ابعت كلمة المنتج على واتساب 01007324075 (مخدة / فرشاة / وان ستيب / أنوار / سماعة) وهنساعدك تكمل الطلب.</p></details>
+    <details class="reveal"><summary>الدفع إزاي؟</summary><p>الدفع كاش عند الاستلام: بتدفع تمن المنتج والشحن للمندوب وانت بتستلم طلبك، من غير أي دفع مقدم.</p></details>
+    <details class="reveal"><summary>الشحن بكام وبيوصل فين؟</summary><p>بنوصل لكل محافظات مصر، وسعر الشحن بيتحسب حسب محافظتك وبيتأكد معاك قبل ما الطلب يتحرك، فمفيش مفاجآت عند الاستلام.</p></details>
+    <details class="reveal"><summary>أقدر أستفسر قبل ما أطلب؟</summary><p>أكيد، ابعت لنا على واتساب 01007324075 واسأل عن أي منتج، وهنرد عليك بالتفاصيل والسعر النهائي شامل الشحن لمحافظتك.</p></details>
+  </div>
+
+  <div class="final reveal">
+    <img src="img/logo.png" alt="لقطة ستور">
+    <h2>لقطتك مستنياك…<br>وادفع لما توصلك</h2>
+    <p>اختار منتجك دلوقتي من التشكيلة، أو كلمنا واتساب وهنرشح لك الأنسب ليك.</p>
+    <div class="hero-cta" style="justify-content:center;margin-top:0">
+      <a class="btn btn-orange" href="#products">شوف المنتجات</a>
+      <a class="btn btn-ghost" href="https://wa.me/201007324075">واتساب 01007324075</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <div>
+      <a class="brand" href="#"><img src="img/logo.png" alt="لقطة ستور"><span>لقطة ستور<small>LAQTA STORE</small></span></a>
+      <p>منتجات عملية للبيت والسفر والعناية بأسعار تشدك، والدفع عند الاستلام وتوصيل لكل مصر.</p>
+    </div>
+    <div>
+      <h4>المنتجات</h4>
+      <ul>
+        <li><a href="https://2156273.eg.dukan.shop/products/3c8ddb125a7c46b0838e3ad7d3c07bbe">مخدة مساج هوائية — 399 جنيه</a></li>
+        <li><a href="https://2156273.eg.dukan.shop/products/2f904ce0ab924be8af70b01c7dbd671d">فرشاة فرد الشعر 5 في 1 — 499 جنيه</a></li>
+        <li><a href="https://2156273.eg.dukan.shop/products/aaae714709f2437795882516630e7224">فرشاة وان ستيب — 399 جنيه</a></li>
+        <li><a href="https://2156273.eg.dukan.shop/products/920ddf930941407f924293d4bf60b9f2">شبكة أنوار 2×2 — 449 جنيه</a></li>
+        <li><a href="https://2156273.eg.dukan.shop/products/2aa7bbfafb364942baf1965f97e71068">Anker Soundcore R50i — 649 جنيه</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>تواصل معانا</h4>
+      <ul>
+        <li><a href="https://wa.me/201007324075">واتساب: 01007324075</a></li>
+        <li><a href="#how">إزاي تطلب</a></li>
+        <li><a href="#faq">أسئلة شائعة</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">لقطة ستور © 2026 — الدفع عند الاستلام، والشحن على العميل حسب المحافظة.</div>
+</div></footer>
+
+<a class="float" href="https://wa.me/201007324075">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2z"/></svg>
+كلمنا واتساب</a>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
