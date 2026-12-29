@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>لوحة لقطة ستور | الزيارات والطلبات</title>
+<link rel="icon" href="img/logo.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--teal:#085c60;--teal-d:#04373c;--orange:#f97316;--orange-d:#ea580c;--cream:#fff7ed;--sand:#faf6ef;--ink:#12222b;--mut:#5a6d78;--line:#e9e2d6;--r:22px;--sh:0 10px 34px rgba(18,34,43,.10)}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.6}
+.wrap{max-width:880px;margin:auto;padding:28px 18px 60px}
+.head{display:flex;align-items:center;gap:14px;margin-bottom:8px}
+.head img{width:60px;height:60px;border-radius:50%;object-fit:cover;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.head h1{font-size:1.7rem;font-weight:900}
+.head small{display:block;color:var(--orange-d);font-weight:800;font-size:.8rem;letter-spacing:.4px}
+.sub{color:var(--mut);margin-bottom:26px}
+.card{background:#fff;border:1px solid #f0e8da;border-radius:var(--r);box-shadow:var(--sh);padding:26px;margin-bottom:20px}
+.card h2{font-weight:900;font-size:1.2rem;margin-bottom:10px}
+.big{font-size:3.4rem;font-weight:900;color:var(--teal);line-height:1.1}
+.big small{font-size:1rem;color:var(--mut);font-weight:700}
+.note{color:var(--mut);font-size:.95rem;margin-top:8px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:6px}
+.links a{display:block;background:var(--cream);border:2px solid #f3e2cc;border-radius:16px;padding:18px;color:var(--ink);text-decoration:none;transition:.2s}
+.links a:hover{border-color:var(--orange);transform:translateY(-2px)}
+.links b{display:block;font-size:1.08rem;font-weight:900;margin-bottom:4px}
+.links span{color:var(--mut);font-size:.93rem}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.kw span{background:#e9f9f1;color:#0a6b4c;border:1.5px solid #25d366;font-weight:800;font-size:.9rem;padding:6px 13px;border-radius:999px}
+button{background:linear-gradient(180deg,#fb923c,var(--orange-d));color:#fff;border:none;font-weight:900;font-size:1rem;padding:12px 26px;border-radius:999px;cursor:pointer;margin-top:16px;box-shadow:0 10px 22px rgba(234,88,12,.35)}
+.err{color:#b91c1c;font-weight:800}
+ol{padding-inline-start:22px;color:var(--mut)}
+ol li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <img src="img/logo.png" alt="لقطة ستور">
+    <h1>لوحة لقطة ستور<small>ADMIN — زيارات وطلبات</small></h1>
+  </div>
+  <p class="sub">أهلًا محمود، دي صفحتك الخاصة لمتابعة المتجر: عدد زيارات الموقع وروابط الطلبات وكل قنوات البيع في مكان واحد.</p>
+
+  <div class="card">
+    <h2>👀 زيارات موقع لقطة ستور</h2>
+    <div class="big"><span id="visits">…</span> <small>زيارة</small></div>
+    <p class="note" id="visits-note">بنحسب مرة واحدة لكل جلسة زائر، من غير أي بيانات شخصية أو تتبع إعلاني. العدّاد بدأ من يوم تركيبه، فالزيارات اللي قبله مش محسوبة.</p>
+    <button onclick="loadVisits()">حدّث الرقم</button>
+  </div>
+
+  <div class="card">
+    <h2>🧾 الطلبات المؤكدة فين؟</h2>
+    <p class="note">الطلب المؤكد بيظهر في <b>حسابك على Taager</b> (الطلبات والمحفظة)، لأن المنصة هي اللي بتأكد الطلب وتشحن وتحصّل عند الاستلام. وطلبات الواتساب بتوصلك رسائل على رقم البيزنس <b>01007324075</b> بكلمة المنتج، فدور على الكلمات دي:</p>
+    <div class="kw">
+      <span>مخدة</span><span>فرشاة</span><span>وان ستيب</span><span>أنوار</span><span>سماعة</span>
+      <span>دفاية 1500</span><span>مكواة عمودي</span><span>مفرمة 5 لتر</span><span>شنطة ضد السرقة</span><span>باديكير كهربائي</span>
+    </div>
+    <p class="note">الربح بيظهر في محفظة Taager بعد التسليم، وقابل للسحب فودافون كاش بعد 24 ساعة من تسليم العميل.</p>
+  </div>
+
+  <div class="card">
+    <h2>🔗 روابط المتجر والطلبات</h2>
+    <div class="links">
+      <a href="https://taager.com/eg/home" target="_blank" rel="noopener"><b>حساب Taager — الطلبات والمحفظة</b><span>سجل دخولك بـ Continue with Google وافتح الطلبات والمحفظة</span></a>
+      <a href="https://2156273.eg.dukan.shop/" target="_blank" rel="noopener"><b>دكان لقطة ستور 2156273</b><span>صفحة الدكان اللي العميل بيطلب منها</span></a>
+      <a href="https://mahmoudayad0.github.io/laqta-store/" target="_blank" rel="noopener"><b>موقع لقطة ستور</b><span>الصفحة اللي الزوار بيشوفوها</span></a>
+      <a href="https://www.facebook.com/LaqtaStoreEG1/" target="_blank" rel="noopener"><b>صفحة فيسبوك لقطة ستور</b><span>بوستات المنتجات ورسائل الصفحة</span></a>
+      <a href="https://www.tiktok.com/@laqta.store.egy" target="_blank" rel="noopener"><b>TikTok لقطة ستور</b><span>@laqta.store.egy — فيديوهات المنتجات</span></a>
+      <a href="https://wa.me/201007324075" target="_blank" rel="noopener"><b>واتساب بيزنس</b><span>01007324075 — رسائل طلبات العملاء</span></a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>إزاي تقرأ الأرقام؟</h2>
+    <ol>
+      <li><b>الزيارات</b> فوق: كام جلسة زائر فتحت الموقع من يوم تركيب العدّاد.</li>
+      <li><b>الطلبات</b>: من Taager بس هي المؤكدة، ورسائل الواتساب بكلمات المنتجات هي طلبات محتاجة تأكيد.</li>
+      <li>لو الزيارات بتزيد ومفيش طلبات، المشكلة في السعر أو الشحن أو صفحة المنتج — ولو مفيش زيارات، المشكلة في التسويق نفسه.</li>
+    </ol>
+  </div>
+</div>
+<script>
+function loadVisits(){
+  var el=document.getElementById('visits'),note=document.getElementById('visits-note');
+  el.textContent='…';
+  fetch('https://abacus.jasoncameron.dev/get/laqta-store-eg/visits')
+    .then(function(r){return r.json()})
+    .then(function(d){
+      if(d&&typeof d.value==='number'){el.textContent=d.value.toLocaleString('ar-EG');}
+      else{el.innerHTML='<span class="err">لسه مفيش زيارات محسوبة</span>';}
+    })
+    .catch(function(){el.innerHTML='<span class="err">تعذر جلب الرقم دلوقتي، جرب تحديث</span>';});
+}
+loadVisits();
+</script>
+</body>
+</html>

@@ -483,6 +483,12 @@ footer{margin-top:70px;background:#0d1b22;color:#a9bcc4;padding:44px 0 110px}
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* عدّاد زيارات مجاني بلا حساب (Abacus) — مرة واحدة لكل جلسة، بلا بيانات شخصية، ولا يعطّل الموقع لو فشل */
+(function(){try{
+  if(sessionStorage.getItem('laqta-visit-counted'))return;
+  sessionStorage.setItem('laqta-visit-counted','1');
+  fetch('https://abacus.jasoncameron.dev/hit/laqta-store-eg/visits',{keepalive:true}).catch(function(){});
+}catch(e){}})();
 </script>
 </body>
 </html>
